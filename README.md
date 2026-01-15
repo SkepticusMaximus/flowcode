@@ -6,14 +6,37 @@ FlowCode democratizes software development by allowing anyone to create function
 
 ## Project Vision
 
-Enable educators, small business owners, hobbyists, and anyone with ideas to build real software without learning traditional programming languages. FlowCode uses AI-powered code generation, transparent compilation, and auditable systems to prevent the "cult AI" scenario where opaque systems could manipulate users.
+Enable educators, small business owners, hobbyists, and anyone with ideas to build real software without learning traditional programming languages. FlowCode uses AI-powered code generation, transparent compilation, and auditable systems to make programming accessible while maintaining complete visibility into how code is created.
 
 ## Core Philosophy
 
 - **Documentation-First Development**: Flowcharts ARE the documentation AND the code
 - **Transparent & Auditable**: All generated code is visible and verifiable
-- **Democratic Tools**: Blockchain-based governance tools for transparent decision-making
+- **Collaborative Learning**: Built-in wiki-style help system where users help each other
 - **FOSS Values**: Free, Libre, and Open Source Software principles throughout
+- **No Black Boxes**: AI assistance is explainable and verifiable
+
+## Key Features
+
+### Visual Programming
+- Flowcharts for program logic
+- Spreadsheets for data and variables
+- GUI designer for interfaces
+- Direct mapping: Visual elements → Code
+
+### AI-Powered Assistance
+- Contextual help system
+- Code generation from flowcharts
+- Real-time error detection
+- Always transparent and auditable
+
+### Collaborative Help Wiki
+- In-IDE help system with user contributions
+- Context-aware assistance (knows what you're working on)
+- Community-driven knowledge base
+- Users can submit corrections and improvements
+- Vote on best solutions (Stack Overflow style)
+- Local LLM integration for intelligent search
 
 ## Directory Structure
 
@@ -24,10 +47,7 @@ flowcode/
 │   ├── notes/                 # Working notes and ideas
 │   └── references/            # Research, articles, chat links
 ├── skills/                    # Claude AI skills for context management
-│   ├── system-context/        # System configuration and tools
-│   ├── personal-context/      # Personal background and thinking
-│   ├── flowcode-project/      # Project status and decisions
-│   └── networking/            # Network and collaboration context
+│   └── flowcode-project/      # Project status and decisions
 ├── proof-of-concept/          # Experimental code and prototypes
 │   ├── dia-xml-parser/        # DIA flowchart to Python converter
 │   └── examples/              # Sample flowcharts and outputs
@@ -37,50 +57,96 @@ flowcode/
 
 ## Current Phase: Foundation & Proof of Concept
 
+**Completed:**
+- ✅ Development environment with MCP filesystem access
+- ✅ Context management skills system
+- ✅ Git workflow and GitHub repository
+- ✅ Project architecture documented in white paper
+
 **In Progress:**
-1. Setting up development environment with MCP filesystem access
-2. Building context management skills
-3. Creating DIA XML → Python proof-of-concept
-4. Documenting architecture in white paper
+- DIA XML → Python proof-of-concept parser
+- Testing foundational architecture
+
+**Next Steps:**
+- Complete DIA parser for IF statements
+- Validate code generation approach
+- Expand to loops, functions, variables
 
 ## Technology Stack
 
-**Current:**
-- DIA: Flowchart design
-- Python: Initial proof-of-concept parser
-- Claude Desktop + MCP: AI-powered development assistance
+**Current Development:**
+- **DIA**: Flowchart design
+- **Python 3.13**: Proof-of-concept implementation
+- **Claude Desktop + MCP**: AI-powered development assistance
+- **Ollama + MiniMind AI**: Local LLM for testing
+- **Git/GitHub**: Version control
 
-**Planned:**
+**Planned for Production:**
 - Custom visual programming interface
 - Multi-language code generation (Python, JavaScript, etc.)
-- Blockchain integration for democracy tools
+- Local LLM integration for help wiki
 - AI-powered code verification ("immune system")
+- Cross-platform support (Linux, Windows, macOS)
 
 ## Related Projects
 
-- **Blockchain Democracy Tools**: Using FlowCode to create transparent governance systems
-- **GNU World Order** (working title): Ethereum contract editing via FlowCode for democratic decision-making
+### Future Separate Projects
+These projects share similar visual programming concepts but are entirely separate codebases:
 
-## Getting Started
+**Ethereum Smart Contract IDE** (Future)
+- Visual flowchart → Ethereum smart contracts
+- Specialized security constraints
+- Separate codebase for security isolation
+- Similar UI/UX philosophy to FlowCode
 
-*Documentation in progress - check back soon!*
+**Blockchain Governance Tools** (Use Case)
+- Democratic decision-making systems
+- Transparent voting and governance
+- Would be BUILT USING the Ethereum IDE
+- Example application, not a separate IDE
 
 ## Philosophy & Motivation
 
 FlowCode addresses several critical problems:
+
 1. **Programming is unnecessarily gatekept** by complex syntax and arcane conventions
-2. **AI-generated code lacks transparency**, creating potential for manipulation
-3. **Democratic tools need to be accessible** to prevent institutional capture
-4. **Visual thinking is valid** and shouldn't require translation to text-based code
+2. **Visual thinking is valid** and shouldn't require translation to text-based code
+3. **AI-generated code can lack transparency**, creating potential for manipulation
+4. **Documentation and code drift apart** in traditional development
+5. **Learning resources are fragmented** across multiple platforms
+
+By making programming visual, transparent, and collaborative, FlowCode empowers people who can think logically but don't want to memorize syntax rules.
+
+## Getting Started
+
+**Current Status:** Early development phase. The proof-of-concept DIA XML parser is under active development.
+
+**To Follow Development:**
+- Watch this repository for updates
+- Read the white paper in `docs/whitepaper/`
+- Check the project status skill in `skills/flowcode-project/`
+
+## System Requirements
+
+**Development System:**
+- Linux (Kubuntu 25.10, but any modern distro should work)
+- Python 3.10+
+- 4GB+ RAM (8GB recommended for comfort)
+- Git for version control
 
 ## License
 
-*To be determined - will be FOSS*
+*To be determined - will be FOSS (likely GPL or MIT)*
+
+## Contributing
+
+Project is in early development. Contribution guidelines coming soon!
 
 ## Contact
 
-Stevo - Design & Prototype Developer
-Project maintained at: [repository URL coming soon]
+**Creator:** Stevo (SkepticusMaximus)  
+**GitHub:** https://github.com/SkepticusMaximus/flowcode  
+**Location:** Adelaide, South Australia
 
 ---
 
